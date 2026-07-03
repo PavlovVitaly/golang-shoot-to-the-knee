@@ -1,0 +1,32 @@
+# Compiled binaries and test flags
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.prof
+
+# Architecture specific extensions
+*.5
+*.6
+*.8
+*.a
+
+# Output of the go-build tool
+/main
+/build/
+
+# IDEs and Editors configuration
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
